@@ -1,0 +1,38 @@
+.sticker-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 19;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.hero-sticker {
+  position: absolute;
+  width: auto;
+  max-width: none;
+  filter: drop-shadow(0 12px 1px rgba(12, 2, 28, 0.12));
+  will-change: transform, opacity;
+  visibility: hidden;
+}
+
+.hero-saitama { height: 24vh; left: 4vw; bottom: 4vh; }
+.hero-genos { height: 30vh; right: 7vw; bottom: 4vh; }
+.hero-tatsu { height: 27vh; right: 8vw; top: 10vh; }
+.hero-impact { height: 22vh; left: 12vw; top: 12vh; }
+.hero-steve { height: 22vh; left: 8vw; bottom: 6vh; }
+.hero-creeper { height: 24vh; right: 12vw; bottom: 4vh; }
+.hero-diamond { height: 12vh; right: 4vw; top: 10vh; }
+.hero-fly { height: 24vh; right: 3vw; top: 36vh; }
+
+@media (max-width: 767px) {
+  .sticker-stage { position: absolute; height: 100%; z-index: 18; }
+  .hero-sticker { visibility: visible !important; position: absolute; filter: drop-shadow(0 7px 1px rgba(12, 2, 28, 0.14)); }
+  .hero-saitama { height: auto; width: 28vw; left: 4vw; top: 4.5vh; }
+  .hero-genos { height: auto; width: 34vw; right: 2vw; top: 40vh; }
+  .hero-tatsu { height: auto; width: 31vw; right: 4vw; top: 145vh; }
+  .hero-impact { height: auto; width: 30vw; left: 3vw; top: 230vh; }
+  .hero-steve { height: auto; width: 28vw; left: 5vw; top: 445vh; }
+  .hero-creeper { height: auto; width: 23vw; right: 7vw; top: 520vh; }
+  .hero-diamond { height: auto; width: 16vw; right: 5vw; top: 600vh; }
+  .hero-fly { height: auto; width: 42vw; right: -4vw; top: 690vh; }
+}

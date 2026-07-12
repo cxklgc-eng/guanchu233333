@@ -1,0 +1,198 @@
+body, body *, a, button { cursor: auto !important; }
+
+#scrollV,
+#scrollMot { display: none !important; }
+
+.s-intro .logo,
+.s-intro .logo * {
+  visibility: hidden !important;
+}
+
+.guanchu-title {
+  position: absolute;
+  z-index: 3;
+  width: 92vw;
+  color: #f5f5ed;
+  font: 400 clamp(7rem, 14vw, 12.5rem)/.78 "Moche", sans-serif;
+  letter-spacing: -.035em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
+.guanchu-title span { display: block; }
+.guanchu-title span:last-child { text-align: right; }
+
+.s-frise img[src*="moments-zp"] {
+  object-fit: cover;
+  object-position: center;
+}
+
+#parchemin {
+  width: 108px;
+  max-height: 108px;
+  object-fit: contain;
+}
+
+.character-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.s-personnage .personnage {
+  width: 80vh;
+  height: 60vh;
+  margin-top: 22vh;
+}
+
+.s-personnage .personnage > img { visibility: hidden !important; }
+.character-video--first { position: absolute; inset: 0; z-index: 3; transform: translateY(8%); }
+
+.s-personnage .tarot,
+.s-personnage .lune,
+.s-personnage .bibli,
+.s-personnage #hibou,
+.s-personnage .foret { display: none !important; }
+
+.gaming-display {
+  position: relative;
+  z-index: 2;
+  width: 72vh;
+  height: 68vh;
+  margin: 14vh 0 0 2vh;
+}
+
+.gaming-item {
+  position: absolute;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 0 rgb(12 2 28 / .12));
+}
+
+.gaming-gamepad { z-index: 3; width: 46%; left: 3%; top: 34%; transform: rotate(-4deg); }
+.gaming-monitor { z-index: 2; width: 43%; right: 8%; top: 14%; transform: rotate(2deg); }
+.gaming-console { z-index: 4; width: 38%; right: 12%; bottom: 8%; transform: rotate(-2deg); }
+
+#lampe > svg,
+#lampe #biographie { display: none !important; }
+
+#lampe { position: relative; }
+
+.character-video--sign {
+  position: absolute;
+  z-index: 1;
+  right: -18%;
+  top: 13%;
+  width: 62%;
+  height: 70%;
+}
+
+.move-sign {
+  position: relative;
+  z-index: 2;
+  width: 74vh;
+  height: 76vh;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.move-sign img { width: 100%; height: 100%; object-fit: contain; }
+.move-sign span {
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  width: 76%;
+  transform: translateX(-50%) rotate(-1deg);
+  color: #0c021c;
+  font: 400 clamp(1.65rem, 4vh, 3.2rem)/1 "Moche", sans-serif;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.hero-steve,
+.hero-fly { display: none !important; }
+
+.s-footer .content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.s-footer .porte,
+.s-footer .calice,
+.s-footer .forme,
+.s-footer .credits { display: none !important; }
+
+.tiktok-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 190px;
+  padding: .72em 1.25em;
+  color: #0c021c;
+  background: #b2a6ff;
+  border: 4px solid #f5f5ed;
+  border-radius: 12px;
+  font: 400 clamp(1.2rem, 2.5vw, 2.2rem)/1 "Moche", sans-serif;
+  transition: color .25s ease, background-color .25s ease, transform .25s ease;
+}
+
+.tiktok-button:hover,
+.tiktok-button:focus-visible {
+  color: #0c021c;
+  background: #f5f5ed;
+  transform: translateY(-4px);
+}
+
+.end-stage {
+  position: relative;
+  width: min(94vw, 1200px);
+  height: 88vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.character-video--end { width: 76%; height: 82%; }
+.end-stage .tiktok-button { position: absolute; right: 2%; bottom: 11%; z-index: 3; }
+
+.continued-copy {
+  position: absolute;
+  z-index: 3;
+  right: 3%;
+  top: 24%;
+  max-width: 9ch;
+  color: #f5f5ed;
+  font: 400 clamp(2.4rem, 5vw, 5.5rem)/.9 "Moche", sans-serif;
+  text-wrap: balance;
+}
+
+@media (max-width: 767px) {
+  html, body { max-width: 100%; overflow-x: clip; }
+  .s-intro { min-height: 100svh; display: flex; align-items: center; padding: 10vh 0; }
+  .guanchu-title { width: 92vw; font-size: 15vw; line-height: .84; }
+  .hero-fly { right: 0; }
+  #parchemin { width: 20vw; max-height: 20vw; }
+  .s-personnage .personnage { width: 100%; height: 58vw; margin: 8vh 0 60vw; }
+  .gaming-display { width: 100%; height: 78vw; margin: 4vh 0 10vh; }
+  #lampe { min-height: 86vh; display: flex; align-items: center; justify-content: center; }
+  .move-sign { width: 94vw; height: 82vh; }
+  .move-sign span { top: 43%; width: 58%; font-size: 4.4vw; }
+  .character-video--sign { right: -5%; top: 21%; width: 54%; height: 54%; }
+  .s-footer { min-height: 100svh; display: flex; align-items: center; justify-content: center; }
+  .s-footer .content { padding: 8vh 3vw; }
+  .end-stage { width: 100%; height: 88vh; display: flex; flex-direction: column; }
+  .character-video--end { width: 100%; height: 65%; }
+  .continued-copy { top: 9%; right: 3%; max-width: 8ch; font-size: 9vw; }
+  .end-stage .tiktok-button { position: relative; right: auto; bottom: auto; margin-top: 2vh; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tiktok-button { transition: none; }
+}
